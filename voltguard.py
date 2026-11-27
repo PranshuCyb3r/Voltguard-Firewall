@@ -72,7 +72,7 @@ class VoltGuardZeroStateConsole(QtWidgets.QMainWindow):
         t_lay = QtWidgets.QHBoxLayout(top_bar)
         t_lay.setContentsMargins(14, 8, 14, 8)
 
-        logo_lbl = QtWidgets.QLabel("⚡")
+        logo_lbl = QtWidgets.QLabel("ZeRoCyB3r")
         logo_lbl.setStyleSheet("color: #ef4444; font-size: 22px; font-weight: bold;")
         t_lay.addWidget(logo_lbl)
 
@@ -296,7 +296,7 @@ class VoltGuardZeroStateConsole(QtWidgets.QMainWindow):
         b_lay.setSpacing(6)
 
         b_head = QtWidgets.QHBoxLayout()
-        b_title = QtWidgets.QLabel("⚡ TACTICAL ATTACK VECTOR INJECTOR & HARDWARE ISOLATION TEST HARNESS")
+        b_title = QtWidgets.QLabel("TACTICAL ATTACK VECTOR INJECTOR & HARDWARE ISOLATION TEST HARNESS")
         b_title.setStyleSheet("color: #ffffff; font-size: 10px; font-weight: 900; letter-spacing: 0.5px;")
         self.lbl_mode = QtWidgets.QLabel("CURRENT MODE: STANDBY // WAITING FOR PACKET INGESTION")
         self.lbl_mode.setStyleSheet("color: #38bdf8; font-size: 9px; font-weight: bold;")
@@ -328,10 +328,10 @@ class VoltGuardZeroStateConsole(QtWidgets.QMainWindow):
         self.btn_stream.clicked.connect(self.toggle_stream)
         inj_row.addWidget(self.btn_stream, stretch=3)
 
-        b1 = self.create_btn("⚡ STUXNET (50k)", "#ef4444", "#7f1d1d", lambda: self.inject(0x0103, 50000))
-        b2 = self.create_btn("⚠️ CAVITATION (300)", "#f59e0b", "#78350f", lambda: self.inject(0x0104, 300))
-        b3 = self.create_btn("🌊 WATER HAMMER", "#00f0ff", "#0369a1", lambda: self.inject(0x0102, 4600))
-        b4 = self.create_btn("🟢 NOMINAL (1,800)", "#00ff88", "#065f46", lambda: self.inject(0x0101, 1800))
+        b1 = self.create_btn("STUXNET (50k)", "#ef4444", "#7f1d1d", lambda: self.inject(0x0103, 50000))
+        b2 = self.create_btn("CAVITATION (300)", "#f59e0b", "#78350f", lambda: self.inject(0x0104, 300))
+        b3 = self.create_btn("WATER HAMMER", "#00f0ff", "#0369a1", lambda: self.inject(0x0102, 4600))
+        b4 = self.create_btn("NOMINAL (1,800)", "#00ff88", "#065f46", lambda: self.inject(0x0101, 1800))
         inj_row.addWidget(b1, stretch=2)
         inj_row.addWidget(b2, stretch=2)
         inj_row.addWidget(b3, stretch=2)
